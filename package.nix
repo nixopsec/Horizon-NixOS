@@ -8,6 +8,7 @@
   makeDesktopItem,
   libxcb,
   libxkbcommon,
+  udev,
   vulkan-loader,
   wayland,
   procps,
@@ -38,6 +39,7 @@ stdenv.mkDerivation (finalAttrs: {
     (lib.getLib stdenv.cc.cc)
     libxcb
     libxkbcommon
+    udev
   ];
 
   # Loaded with dlopen, so autoPatchelfHook can't find them in DT_NEEDED.
